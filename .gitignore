@@ -1,6 +1,5 @@
 # Aptos related files
 .aptos
-.env
 contract/build
 
 # Logs
@@ -21,7 +20,6 @@ package-lock.json
 pnpm-lock.yaml
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -33,3 +31,4 @@ pnpm-lock.yaml
 
 # template related files
 example-collection/
+config.bat
